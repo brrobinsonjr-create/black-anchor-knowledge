@@ -12,3 +12,7 @@
 ## 2026-11-19
 - Added summaries for Web Design, SEO, Brand Strategy, Branding and Print Design from the published service pages.
 - Cross-linked the service records and aligned the pricing overview and buyer FAQ with the published standard packages and separate Recruit offer.
+
+## 2026-11-22
+- Replaced the former Dallas service-area record with the canonical Dallas Web Design coverage concept and documented the permanent redirect. Aligned the coverage index, bundle index, and sitemap inventory with the move from Service Areas to Services.
+- Verified the live Dallas link in llms.txt and refreshed the Fort Worth and Dallas SEO coverage with the titles, meta descriptions, and H1s served by the live pages.

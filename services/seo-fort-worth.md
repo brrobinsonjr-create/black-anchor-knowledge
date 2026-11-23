@@ -1,13 +1,15 @@
 ---
 type: Service
-title: SEO — Fort Worth
-description: Search engine optimization in Fort Worth by Black Anchor Design; agreements are deliverables-based, not hours-based.
-resource: https://blackanchordesign.com/services/fort-worth-seo
+title: "Fort Worth SEO Services | Local SEO for Contractors"
+description: "Local SEO Fort Worth for contractors — Google Maps, citations, and monthly reporting. Plans from $1,500. No ranking guarantees. Book a free consultation."
+resource: https://www.blackanchordesign.com/services/fort-worth-seo
 tags: [seo, fort-worth, search]
-timestamp: 2026-11-19
+timestamp: 2026-11-22
 ---
 
 # SEO — Fort Worth
+
+- **Live H1:** Fort Worth SEO Services for Contractors
 
 Black Anchor Design provides deliverables-based SEO in Fort Worth, combining technical SEO, local listings and reporting for commercially relevant searches. See [how SEO performance is measured and where AEO and GEO fit](../pages/services/fort-worth-seo.md).
 

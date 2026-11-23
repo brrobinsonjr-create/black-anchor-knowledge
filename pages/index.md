@@ -1,9 +1,9 @@
 # All Site Pages — OKF Coverage
 
-One concept per URL in the live sitemap fetched 2026-11-14. Exact total: 184 URLs.
+Coverage based on the live sitemap fetched 2026-11-14, with the Dallas entry updated 2026-11-22. Exact total: 184 URLs.
 
 
-## Services — 14
+## Services — 15
 
 - [Services](services.md) — https://www.blackanchordesign.com/services (lastmod 2026-11-12)
 - [Branding Statistics 2025](services/branding/branding-statistics-2025.md) — https://www.blackanchordesign.com/services/branding/branding-statistics-2025 (lastmod 2026-11-13)
@@ -19,6 +19,7 @@ One concept per URL in the live sitemap fetched 2026-11-14. Exact total: 184 URL
 - [2025 SEO Expertise](services/local-seo/2025-seo-expertise.md) — https://www.blackanchordesign.com/services/local-seo/2025-seo-expertise (lastmod 2026-11-12)
 - [Mergers And Transitions](services/mergers-and-transitions.md) — https://www.blackanchordesign.com/services/mergers-and-transitions (lastmod 2026-11-12)
 - [Web Design Statistics 2025](services/web-design/web-design-statistics-2025.md) — https://www.blackanchordesign.com/services/web-design/web-design-statistics-2025 (lastmod 2026-11-13)
+- [Dallas Web Design](services/web-design/dallas-tx.md) — https://www.blackanchordesign.com/services/web-design/dallas-tx (lastmod 2026-11-20)
 
 ## Industries — 13
 
@@ -36,7 +37,7 @@ One concept per URL in the live sitemap fetched 2026-11-14. Exact total: 184 URL
 - [Premium Development](industries/premium-development.md) — https://www.blackanchordesign.com/industries/premium-development (lastmod 2026-11-09)
 - [Service Businesses](industries/service-businesses.md) — https://www.blackanchordesign.com/industries/service-businesses (lastmod 2026-11-09)
 
-## Service Areas — 23
+## Service Areas — 22
 
 - [Service Areas](service-areas.md) — https://www.blackanchordesign.com/service-areas (lastmod 2026-11-12)
 - [Addison TX](service-areas/addison-tx.md) — https://www.blackanchordesign.com/service-areas/addison-tx (lastmod 2026-11-09)
@@ -48,7 +49,6 @@ One concept per URL in the live sitemap fetched 2026-11-14. Exact total: 184 URL
 - [Burleson TX](service-areas/burleson-tx.md) — https://www.blackanchordesign.com/service-areas/burleson-tx (lastmod 2026-11-09)
 - [Carrollton TX](service-areas/carrollton-tx.md) — https://www.blackanchordesign.com/service-areas/carrollton-tx (lastmod 2026-11-09)
 - [Coppell TX](service-areas/coppell-tx.md) — https://www.blackanchordesign.com/service-areas/coppell-tx (lastmod 2026-11-09)
-- [Dallas TX](service-areas/dallas-tx.md) — https://www.blackanchordesign.com/service-areas/dallas-tx (lastmod 2026-11-10)
 - [Euless TX](service-areas/euless-tx.md) — https://www.blackanchordesign.com/service-areas/euless-tx (lastmod 2026-11-11)
 - [Flower Mound TX](service-areas/flower-mound-tx.md) — https://www.blackanchordesign.com/service-areas/flower-mound-tx (lastmod 2026-11-11)
 - [Frisco TX](service-areas/frisco-tx.md) — https://www.blackanchordesign.com/service-areas/frisco-tx (lastmod 2026-11-09)

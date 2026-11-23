@@ -1,13 +1,13 @@
 ---
 type: Service Page
-title: "Dallas SEO — Black Anchor Design"
-description: "Black Anchor Design page in the Services section at /services/fort-worth-seo/dallas-seo - sitemap last modified 2026-11-13."
+title: "Dallas SEO Services | Local SEO for Contractors"
+description: "Local SEO in Dallas for contractors — Google Maps, citations, neighborhood pages, and monthly reporting. Plans from $1,500. No ranking guarantees."
 resource: https://www.blackanchordesign.com/services/fort-worth-seo/dallas-seo
 tags: [services, site-page, dallas-seo]
-timestamp: 2026-11-13
+timestamp: 2026-11-22
 ---
 
-# Dallas SEO — Black Anchor Design
+# Dallas SEO Services for Contractors
 
 - **Live page:** https://www.blackanchordesign.com/services/fort-worth-seo/dallas-seo
 - **Path:** /services/fort-worth-seo/dallas-seo
@@ -15,4 +15,4 @@ timestamp: 2026-11-13
 - **Sitemap last modified:** 2026-11-13
 - **Business:** [Black Anchor Design](../../../business/black-anchor-design.md)
 
-Inventory coverage concept generated 2026-11-14 from the live sitemap (lastmod shown). Title is derived from the URL slug — it is not a claim about the page's full content. Enrich from the live page before relying on detailed claims from this stub.
+Page title, meta description, and H1 verified on the live page on 2026-11-22.

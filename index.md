@@ -37,4 +37,4 @@ Knowledge about Black Anchor Design, LLC, a Fort Worth web design and branding c
 - [Buyer FAQs](faqs/buyer-faqs.md)
 
 ## All Site Pages (expanded 2026-11-14)
-- [All Site Pages](pages/index.md) — one coverage concept for every URL in the live sitemap: 184 pages (Services 14, Industries 13, Service Areas 23, About 5, Pricing 8, Work 26, Blog/Posts 40, Other site pages 55). The index records the November 14 sitemap snapshot. Selected records include summaries sourced from the live pages.
+- [All Site Pages](pages/index.md) — one coverage concept per inventory URL: 184 pages (Services 15, Industries 13, Service Areas 22, About 5, Pricing 8, Work 26, Blog/Posts 40, Other site pages 55). The index records the November 14 sitemap snapshot with the corrected Dallas Web Design coverage. Selected records include summaries sourced from the live pages.
