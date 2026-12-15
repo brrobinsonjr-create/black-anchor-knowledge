@@ -16,3 +16,7 @@
 ## 2026-11-22
 - Replaced the former Dallas service-area record with the canonical Dallas Web Design coverage concept and documented the permanent redirect. Aligned the coverage index, bundle index, and sitemap inventory with the move from Service Areas to Services.
 - Verified the live Dallas link in llms.txt and refreshed the Fort Worth and Dallas SEO coverage with the titles, meta descriptions, and H1s served by the live pages.
+
+## 2026-12-15
+- Aligned the Dallas Web Design and Dallas SEO records with their published contractor copy and metadata. Added canonical service links, clarified ownership, and labeled the November sitemap inventory as historical.
+- Published the same day: website changes republished, llms.txt replaced, and this bundle updated. The legacy `/service-areas/dallas-tx` URL is a single 301 rule in the site's URL redirect settings.
