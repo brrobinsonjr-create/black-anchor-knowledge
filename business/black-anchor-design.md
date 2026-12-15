@@ -1,28 +1,29 @@
 ---
 type: Business
 title: Black Anchor Design
-description: Fort Worth web design and branding company for contractors and local trades, founded by Bobby Robinson.
+description: Independent Fort Worth web strategy consultancy for AEC, infrastructure and defense contractors and commercial trades, founded by Bobby Robinson.
 resource: https://blackanchordesign.com/
 tags: [web-design, fort-worth, branding, contractors]
-timestamp: 2026-11-14
+timestamp: 2026-12-15
 ---
 
 # Black Anchor Design
 
-Black Anchor Design, LLC is a web strategy, web design, and branding consultancy in Fort Worth, Texas, owned by [Bobby Robinson](bobby-robinson.md).
-
-It builds websites for construction and contractor businesses — especially heavy civil and critical-infrastructure firms — and for local trades. See [Construction](../industries/construction.md) and [Heavy Civil](../industries/heavy-civil.md).
+Black Anchor Design, LLC is an independent web strategy consultancy in Fort Worth, Texas, owned by [Bobby Robinson](bobby-robinson.md). It provides web design and development, brand strategy and search services for AEC, infrastructure and defense contractors and commercial trades, and also serves select developers, manufacturers, suppliers and service businesses. See [Construction](../industries/construction.md) and [Heavy Civil](../industries/heavy-civil.md).
 
 ## Core services
 - [Web Design — Fort Worth](../services/web-design-fort-worth.md)
 - [SEO — Fort Worth](../services/seo-fort-worth.md)
+- [Dallas Web Design](../pages/services/web-design/dallas-tx.md)
+- [Dallas SEO](../pages/services/fort-worth-seo/dallas-seo.md)
 - [Branding](../services/branding.md)
 - [Local SEO](../services/local-seo.md)
 - [Shopify Web Design](../services/shopify-web-design.md)
 
 ## How it works
-- Clients own their domain from day one and have access to their project files. Nothing is locked behind Black Anchor.
-- Pricing is fixed by tier and published on the site — see [Pricing Overview](../pricing/pricing-overview.md).
+- Clients control their domains, client-owned accounts and business-specific assets from day one. Ownership of new paid deliverables follows the signed agreement and applicable third-party licenses. Black Anchor Design retains its reusable code, templates, systems and methods. See the [business continuity and ownership policy](https://www.blackanchordesign.com/dead-mans-file).
+- Websites are built on Duda (through Without Code), Wix Studio, Shopify and Webflow; custom web apps are built in Bubble.io. No WordPress.
+- Pricing is fixed by tier and published on the site. Standard website packages start at $8,500; the limited Recruit case-study offer is separate. See [Pricing Overview](../pricing/pricing-overview.md).
 - A 15% service discount applies for military, veterans, law enforcement, and first responders only.
 - All inquiries go through the Contact page — see [Contact and location](contact-and-location.md).
 
