@@ -23,3 +23,4 @@
 
 ## 2026-12-17
 - Added the Google Business Profile / Google Maps link (cid 15282519966411648987) to `business/contact-and-location.md`, matching the `hasMap` and `sameAs` links in the website schema. Website schema now lists one location, 2833 Crockett St, Ste 502, Fort Worth, TX; the two duplicate location entries were removed from the site.
+- Website schema rollout: one master business entry now sits in the site-wide header, and each page's own copy was removed (83 pages). All 159 live pages were checked after publishing. The schema uses hello@blackanchordesign.com as the one email and x.com/blackanchorwsc as the X profile; `business/contact-and-location.md` updated to match.
