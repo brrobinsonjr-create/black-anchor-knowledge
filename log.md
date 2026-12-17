@@ -20,3 +20,6 @@
 ## 2026-12-15
 - Aligned the Dallas Web Design and Dallas SEO records with their published contractor copy and metadata. Added canonical service links, clarified ownership, and labeled the November sitemap inventory as historical.
 - Published the same day: website changes republished, llms.txt replaced, and this bundle updated. The legacy `/service-areas/dallas-tx` URL is a single 301 rule in the site's URL redirect settings.
+
+## 2026-12-17
+- Added the Google Business Profile / Google Maps link (cid 15282519966411648987) to `business/contact-and-location.md`, matching the `hasMap` and `sameAs` links in the website schema. Website schema now lists one location, 2833 Crockett St, Ste 502, Fort Worth, TX; the two duplicate location entries were removed from the site.

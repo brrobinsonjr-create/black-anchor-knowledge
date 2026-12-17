@@ -4,13 +4,14 @@ title: Contact and Location — Black Anchor Design
 description: Verified address, phone, and contact rule for Black Anchor Design in Fort Worth.
 resource: https://blackanchordesign.com/contact
 tags: [contact, fort-worth, address, phone]
-timestamp: 2026-11-14
+timestamp: 2026-12-17
 ---
 
 # Contact and Location
 
 - **Business:** [Black Anchor Design](black-anchor-design.md), LLC
 - **Address:** 2833 Crockett St, Ste 502, Fort Worth, TX — as shown on the live Google Business Profile / Google Maps listing verified 2026-11-06
+- **Google Business Profile / Google Maps:** https://www.google.com/maps?cid=15282519966411648987 (the only Black Anchor Design listing; the same link appears in the website's schema)
 - **Phone:** 817-818-7708
 - **Website:** https://blackanchordesign.com/
 
