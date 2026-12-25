@@ -31,5 +31,5 @@ Standard website packages start at **$8,500** with Commander.
 ## Terms
 - Payment split 60/25/15. Captain, Vice Admiral, Fleet Admiral, and Master Chief Diver can pay by ACH with no card fee; major cards carry a 3% card fee.
 - 15% discount: military / veterans / law enforcement / first responders only
-- Eligible new standard-package proposals receive 5% off for full payment at signing through December 31, 2026. Discounts cannot be combined. Recruit is ineligible.
+- Eligible new standard-package proposals receive 5% off for full payment at signing through December 31, 2027. Discounts cannot be combined. Recruit is ineligible.
 - Book by December 31, 2026 for the remaining 2026 project slots; later bookings go into 2027.
