@@ -10,7 +10,7 @@ timestamp: 2026-12-25
 # Buyer FAQs
 
 ## Who owns my website and domain?
-You do. You own your domain from day one and have access to your project files. Nothing is locked behind Black Anchor Design.
+You do. Your domain, logins, and hosting are yours from day one, and your files are yours as each phase is paid for. Nothing is locked behind Black Anchor Design.
 
 ## How do I get started or ask a question?
 Use the Contact page on blackanchordesign.com — all communication goes there, unless you are booking a consultation. See [Contact and Location](../business/contact-and-location.md).
