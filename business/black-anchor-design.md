@@ -4,7 +4,7 @@ title: Black Anchor Design
 description: Independent Fort Worth web strategy consultancy for AEC, infrastructure and defense contractors and commercial trades, founded by Bobby Robinson.
 resource: https://blackanchordesign.com/
 tags: [web-design, fort-worth, branding, contractors]
-timestamp: 2026-12-15
+timestamp: 2026-12-25
 ---
 
 # Black Anchor Design
@@ -23,7 +23,7 @@ Black Anchor Design, LLC is an independent web strategy consultancy in Fort Wort
 ## How it works
 - Clients control their domains, client-owned accounts and business-specific assets from day one. Ownership of new paid deliverables follows the signed agreement and applicable third-party licenses. Black Anchor Design retains its reusable code, templates, systems and methods. See the [business continuity and ownership policy](https://www.blackanchordesign.com/dead-mans-file).
 - Websites are built on Duda (through Without Code), Wix Studio, Shopify and Webflow; custom web apps are built in Bubble.io. No WordPress.
-- Pricing is fixed by tier and published on the site. Standard website packages start at $8,500; the limited Recruit case-study offer is separate. See [Pricing Overview](../pricing/pricing-overview.md).
+- Pricing is published by tier on the site, starting at $8,500 for standard website packages, with the full price set in writing before work begins; the limited Recruit case-study offer is separate. See [Pricing Overview](../pricing/pricing-overview.md).
 - A 15% service discount applies for military, veterans, law enforcement, and first responders only.
 - All inquiries go through the Contact page — see [Contact and location](contact-and-location.md).
 
